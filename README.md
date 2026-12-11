@@ -1,1 +1,1 @@
-# Kiem-thu-phan-men-Truong-Hung-hotel
+# Kiem-thu-phan-mem-Truong-Hung-hotel
