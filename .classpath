@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/jdk-21">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry excluding="build/**|reports/**" kind="src" path="test/unit"/>
+	<classpathentry excluding="build/**|reports/**" kind="src" path="test/integration"/>
+	<classpathentry excluding="config/**|unit/**|integration/**|system/**|performance/**|security/**|usability/**|compatibility/**|coverage/**|reports/**" kind="src" path="test"/>
+	<classpathentry kind="lib" path="lib/mssql-jdbc-13.4.0.jre11.jar"/>
+	<classpathentry kind="lib" path="lib/jfreechart-1.5.3.jar"/>
+	<classpathentry kind="lib" path="lib/jcommon-1.0.24.jar"/>
+	<classpathentry kind="lib" path="lib/junit-platform-console-standalone-1.11.4.jar"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>

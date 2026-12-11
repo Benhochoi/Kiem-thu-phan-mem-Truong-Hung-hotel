@@ -1,0 +1,68 @@
+# =====================================================================
+# 1. CƠ SỞ DỮ LIỆU & BẢN SAO LƯU (SQL SERVER / LOCAL DB)
+# =====================================================================
+*.mdf
+*.ldf
+*.ndf
+*.bak
+*.trn
+*.dacpac
+*.bacpac
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+
+# Chặn các file dump dữ liệu .sql (chỉ giữ lại khung bảng rỗng schema.sql cho JUnit)
+*.sql
+!test/integration/support/schema.sql
+
+# Cấu hình kết nối / mật khẩu cục bộ (nếu có)
+.env
+.env.*
+*.secret
+db.local.*
+
+# =====================================================================
+# 2. DỮ LIỆU CHẠY THỬ, LOG MẪU THÔ, SNAPSHOT DB & DỮ LIỆU XUẤT RA
+# =====================================================================
+# Dữ liệu CSV, log, snapshot bảng DB trước/sau khi chạy test
+*.csv
+*.log
+database.txt
+fixture.txt
+*-before.txt
+*-after.txt
+
+# Bỏ qua toàn bộ dữ liệu kết quả sinh ra trong các thư mục reports/
+# (nhưng vẫn giữ lại file .gitkeep để không mất cấu trúc cây thư mục trên GitHub)
+test/reports/*
+test/unit/reports/*
+test/integration/reports/*
+test/**/reports/*
+!test/**/reports/.gitkeep
+
+# Dữ liệu phiếu hóa đơn khách hàng xuất ra ở máy local
+HoaDon/
+HoaDon_*.html
+
+# =====================================================================
+# 3. FILE BIÊN DỊCH TẠM & HỆ ĐIỀU HÀNH
+# =====================================================================
+bin/
+test/integration/build/
+**/classes/
+**/test-home/
+*.class
+__pycache__/
+*.pyc
+
+Thumbs.db
+.DS_Store
+~$*.xlsx
+~$*.docx
+
+# Bảo vệ tuyệt đối package mã nguồn Java tên là "data" không bị nhầm với thư mục dữ liệu
+!src/data/**
+!test/data/**
+!test/unit/data/**
